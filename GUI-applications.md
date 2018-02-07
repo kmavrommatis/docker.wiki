@@ -1,3 +1,5 @@
+_Based on information gathered from the internet (https://github.com/JAremko/docker-x11-bridge, https://xpra.org/)_
+
 ## There are multiple ways to run a gui application using docker.
 The following notes are using the docker-x11-bridge which has the following features
 * is fully containerized, i.e. can be deployed to either an RCE site shell server, an AWS instance, or on the laptop
